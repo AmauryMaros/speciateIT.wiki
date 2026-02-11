@@ -1,7 +1,3 @@
-## **Installation Guide**
-
-The installation is performed using the **terminal**.
-
 ### **1. Open the Terminal**
 
 * **macOS**
